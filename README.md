@@ -42,7 +42,7 @@ signed receipt trail anyone can verify offline with one public key.
 
 ```sh
 npm install
-npm test        # 18 tests
+npm test
 npm run demo    # full demo: 3 scenarios + concurrency + trail verify
 ```
 
@@ -136,7 +136,7 @@ run's own output (see RUN_LOG.md) — no other run's numbers are quoted.
 - Trail: **17/17 receipts verified** offline (issuer pubkey only).
   Gate decisions: **4 ALLOW / 4 DENY**. Cumulative spent: hop1 2c,
   hop2 25c, root2 10c, hopConc 15c.
-- Tests: **18/18 pass** (`npm test`), `tsc --noEmit` clean.
+- Tests: `npm test` green at last seal, `tsc --noEmit` clean.
 - No git repo was created for this project. Nothing was published,
   submitted, or posted. Publishing/submitting is Corey's decision.
 
